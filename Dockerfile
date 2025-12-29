@@ -5,7 +5,7 @@ FROM python:3.12-slim
 WORKDIR /app
 
 # Copy only the Python program and .pkl files
-COPY gate_checker_ml_learn.py /app/
+COPY GateStateClassifier.py /app/
 COPY gate_state_pipeline.pkl /app/
 COPY requirements.txt /app/
 
