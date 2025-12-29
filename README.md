@@ -22,7 +22,7 @@ This project provides two interfaces for gate state classification:
 
 ```
 gate_checker/
-├── gate_checker_ml_learn.py      # Main ML classifier script
+├── GateStateClassifier.py        # Main ML classifier script
 ├── GateStateClassifierGui.py      # GUI application
 ├── gate_checker.py                # Additional utilities
 ├── Dockerfile                     # Docker configuration
@@ -58,22 +58,22 @@ pip install -r requirements.txt
 
 #### Classify a single image:
 ```bash
-python gate_checker_ml_learn.py /path/to/image.jpg
+python GateStateClassifier.py /path/to/image.jpg
 ```
 
 #### Test a directory recursively:
 ```bash
-python gate_checker_ml_learn.py /path/to/test/directory
+python GateStateClassifier.py /path/to/test/directory
 ```
 
 #### Default test (assets directory):
 ```bash
-python gate_checker_ml_learn.py
+python GateStateClassifier.py
 ```
 
 #### Verbose output:
 ```bash
-python gate_checker_ml_learn.py /path/to/image.jpg -v
+python GateStateClassifier.py /path/to/image.jpg -v
 ```
 
 ### Graphical User Interface
